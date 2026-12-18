@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FitZone Gym | New Delhi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="#" class="logo">FIT<span>ZONE</span></a>
+  <button class="burger" aria-label="Menu">☰</button>
+  <div class="links">
+    <a href="#programs">Programs</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#plans">Plans</a>
+    <a href="#trial" class="btn">Free Trial</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-text">
+  <small>GYM · NEW DELHI</small>
+  <h1>Build Your <em>Strongest</em> Self</h1>
+  <p>Expert trainers, modern equipment and classes for every level. Start with a free 3-day trial.</p>
+  <a href="#trial" class="btn">Claim Free Trial</a>
+  <a href="#plans" class="btn ghost">View Plans</a>
+  <div class="num">
+    <div><b>20+</b>Weekly classes</div>
+    <div><b>6 AM</b>Opens daily</div>
+    <div><b>Certified</b>Trainers</div>
+  </div>
+  </div>
+  <div class="hero-img"><img src="hero-gym.svg" alt="Barbell, kettlebell and dumbbell"></div>
+</header>
+
+<section id="programs">
+  <div class="head"><small>PROGRAMS</small><h2>Train Your Way</h2></div>
+  <div class="grid" id="programs-grid"></div>
+</section>
+
+<section id="schedule" style="background:#0f1216">
+  <div class="head"><small>TIMETABLE</small><h2>Class Schedule</h2></div>
+  <div class="tabs" id="tabs"></div>
+  <div class="table" id="table"></div>
+</section>
+
+<section id="plans">
+  <div class="head"><small>MEMBERSHIP</small><h2>Simple, Honest Pricing</h2></div>
+  <div class="plans">
+    <div class="plan"><h3>Monthly</h3><div class="price">₹1,500</div><p>per month</p><ul><li>Full gym access</li><li>2 group classes / week</li><li>Locker room</li></ul><a href="#trial" class="btn ghost">Choose Plan</a></div>
+    <div class="plan best"><span class="tag">BEST VALUE</span><h3>Quarterly</h3><div class="price">₹3,999</div><p>for 3 months</p><ul><li>Full gym access</li><li>Unlimited group classes</li><li>1 free personal session</li></ul><a href="#trial" class="btn">Choose Plan</a></div>
+    <div class="plan"><h3>Yearly</h3><div class="price">₹11,999</div><p>for 12 months</p><ul><li>Full gym access</li><li>Unlimited group classes</li><li>4 personal sessions</li></ul><a href="#trial" class="btn ghost">Choose Plan</a></div>
+  </div>
+</section>
+
+<section id="trial" style="background:#0f1216">
+  <div class="head"><small>START TODAY</small><h2>Get Your Free Trial</h2></div>
+  <div class="trial">
+    <form id="form">
+      <input id="name" placeholder="Full name">
+      <input id="phone" placeholder="Phone number" inputmode="numeric">
+      <select id="goal"><option value="">Your goal</option><option>Lose weight</option><option>Build muscle</option><option>Get fitter</option><option>Learn yoga</option></select>
+      <button class="btn" type="submit">Claim My Free Trial</button>
+      <p id="msg"></p>
+    </form>
+  </div>
+</section>
+
+<footer>© 2026 FitZone Gym · Concept website designed and built by Vivek Kumar</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
